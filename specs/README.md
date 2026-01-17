@@ -7,6 +7,37 @@
 
 Design documentation for Loom, an AI-powered coding agent in Rust.
 
+## Writing Specifications
+
+Use these templates when creating new specifications:
+
+| Template | Purpose |
+|----------|---------|
+| [SPEC_TEMPLATE.md](./SPEC_TEMPLATE.md) | Base template for new feature specifications |
+| [IMPLEMENTATION_PLAN_TEMPLATE.md](./IMPLEMENTATION_PLAN_TEMPLATE.md) | Phase-based implementation checklist |
+
+### Status Values
+
+| Status | Meaning |
+|--------|---------|
+| `Draft` | Spec is being designed, not finalized |
+| `Proposed` | Early stage, open for feedback |
+| `Approved` | Approved for implementation |
+| `Planned` | Designed but not yet implemented |
+| `Implemented` | Feature is complete and deployed |
+
+### Workflow
+
+1. Copy `SPEC_TEMPLATE.md` to `[feature]-system.md`
+2. Fill in all sections, set status to `Draft`
+3. After review, update status to `Approved`
+4. Copy `IMPLEMENTATION_PLAN_TEMPLATE.md` to `[feature]-implementation-plan.md`
+5. Implement phase by phase, marking tasks with `[x]` and phases with `✅ COMPLETED`
+6. Reference commits in each phase: `**Completed in commit:** abc123f`
+7. After full implementation, update spec status to `Implemented`
+
+---
+
 ## Core Architecture
 
 | Spec | Code | Purpose |
